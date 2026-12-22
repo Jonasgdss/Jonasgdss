@@ -1,16 +1,22 @@
-## Hi there 👋
+# Jonas Santos
 
-<!--
-**Jonasgdss/Jonasgdss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo Ciência da Computação na UniFavip Wyden, em Pernambuco, e cibersegurança na Desec Security. Gosto de entender o problema de quem vai usar antes de começar a programar.
 
-Here are some ideas to get you started:
+**Linguagens:** HTML, CSS, JavaScript, PHP, Python e SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Ferramentas:** SQLite, Matplotlib e CustomTkinter
+
+## Projetos
+
+**Armazena+**: controle de estoque de obra, com perfis de acesso, alertas do que está acabando e gráficos. Feito em grupo na faculdade, com Python e SQLite.
+
+**[Exercícios de Python](https://github.com/Jonasgdss/exercicios-python)**: a base da linguagem, organizada por assunto.
+
+## Certificados
+
+- Introdução ao Pentest na Prática, Desec Security
+- Cyber Threat Management, Cisco
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jonas-santos-a2902934a/)
